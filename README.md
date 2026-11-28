@@ -1,0 +1,75 @@
+# TikTok slideshow skill: plan slideshows that bring users to your app
+
+A free, open-source agent skill for Claude Code, Codex, Cursor, Gemini CLI and any agent that reads `SKILL.md`. Ask
+your agent for TikTok or Instagram slideshows for your app and it plans them the way the slideshows that grew are made:
+the hook, every slide's words, where the app goes, the picture brief and the caption.
+
+The rules come from a study of **131 TikTok and Instagram slideshows that grew**, in English, Japanese, Korean,
+Brazilian Portuguese and Spanish, each account's hit set against its own flop:
+[hookslides.app/study](https://hookslides.app/study?utm_source=skill).
+
+- **The post decides, not the template.** 20 of 27 accounts whose hit got 5x their own flop used the same format for
+  both. So the skill plans many posts, each with a new hook, and reads their numbers.
+- **The app never goes on slide 1.** 0 of 17 app posts over 50K likes did it. The skill names the app once, in the
+  middle.
+- **Slide 1:** one or two lines, centred near half height (the median of all 131), at TikTok's own text size.
+- **2 to 6 slides, real photos, one item a slide in lists, the chat app of the country** (LINE in Japan, WhatsApp in
+  dark mode for Portuguese and Spanish).
+
+## Install
+
+Any agent ([skills.sh](https://skills.sh)):
+
+```sh
+npx skills add tomoyaf/tiktok-slideshow-skill
+```
+
+Claude Code, as a plugin:
+
+```text
+/plugin marketplace add tomoyaf/tiktok-slideshow-skill
+/plugin install tiktok-slideshows@tiktok-slideshow-skill
+```
+
+Claude Code, by hand: copy `skills/tiktok-slideshows` to `~/.claude/skills/` (or `.claude/skills/` in a project).
+
+Gemini CLI: `gemini extensions install https://github.com/tomoyaf/tiktok-slideshow-skill`
+
+Codex, Cursor and others: `npx skills add tomoyaf/tiktok-slideshow-skill -a codex` (or `-a cursor`), or copy
+`skills/tiktok-slideshows` to the agent's skills folder.
+
+## Use
+
+> Plan 3 TikTok slideshows for my app. It's a budgeting app for students.
+
+> Write 10 hooks for a slideshow about my language app, then pick the best 3.
+
+> Turn this tip list into a 5-slide TikTok slideshow with the app in tip 3.
+
+The agent reads your repository or asks a few questions about the app, picks recipes, writes the hooks and slides, and
+gives you a table per slideshow that you can post by hand.
+
+## What's inside
+
+| File | What |
+|---|---|
+| [`SKILL.md`](skills/tiktok-slideshows/SKILL.md) | The workflow: the app, recipes, hooks, slides, pictures, caption, the post-and-read loop |
+| [`references/recipes.md`](skills/tiktok-slideshows/references/recipes.md) | Eight recipes slide by slide: tips, transform, chat, story, one-item-a-slide list, quiz, timeline, tier list |
+| [`references/hooks.md`](skills/tiktok-slideshows/references/hooks.md) | 13 hook shapes with examples, and what separated hits from flops on the same account |
+| [`references/pictures.md`](skills/tiktok-slideshows/references/pictures.md) | Real photos first; an AI picture brief when real ones are missing; sizes |
+| [`references/study.md`](skills/tiktok-slideshows/references/study.md) | The study's numbers, with links to the posts |
+
+## Render, post and read views back
+
+The skill plans for free. To have the slides drawn as 1080x1920 and 1080x1350 JPEGs in these formats, posted to your own
+TikTok and Instagram now or on a schedule, and each post's views read back so your agent writes the next hooks from
+what held, use [HookSlides](https://hookslides.app/?utm_source=skill) from the same agent (7-day free trial, 25
+languages):
+
+```sh
+claude mcp add --transport http hookslides https://hookslides.app/mcp
+```
+
+## License
+
+MIT. Made by [HookSlides](https://hookslides.app/?utm_source=skill) (Fluxenic Inc.). Issues and pull requests welcome.

@@ -1,0 +1,24 @@
+{
+  "name": "tiktok-slideshow-skill",
+  "owner": { "name": "HookSlides", "email": "support@hookslides.app" },
+  "metadata": {
+    "description": "Plan TikTok and Instagram slideshows that market an app, from a study of 131 slideshows that grew.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tiktok-slideshows",
+      "description": "Hook shapes, eight slide-by-slide recipes and the rules from 131 TikTok and Instagram slideshows that grew: plan slideshows that bring users to your app.",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "author": { "name": "HookSlides", "url": "https://hookslides.app/?utm_source=skill" },
+      "homepage": "https://hookslides.app/study?utm_source=skill",
+      "repository": "https://github.com/tomoyaf/tiktok-slideshow-skill",
+      "license": "MIT",
+      "keywords": ["tiktok", "instagram", "slideshow", "carousel", "marketing", "app-marketing", "hooks", "ugc"],
+      "category": "marketing",
+      "skills": ["./skills/tiktok-slideshows"]
+    }
+  ]
+}
