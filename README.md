@@ -70,6 +70,11 @@ languages):
 claude mcp add --transport http hookslides https://hookslides.app/mcp
 ```
 
+
+## Check a slide by hand
+
+The free [TikTok slideshow safe zone checker](https://hookslides.app/tiktok-safe-zone?utm_source=skill) shows what TikTok's buttons and caption cover on a slide (9:16 and Instagram 4:5). No sign-up, and the pictures stay in your browser.
+
 ## License
 
 MIT. Made by [HookSlides](https://hookslides.app/?utm_source=skill) (Fluxenic Inc.). Issues and pull requests welcome.
