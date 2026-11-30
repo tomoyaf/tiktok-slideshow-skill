@@ -6,7 +6,7 @@ the hook, every slide's words, where the app goes, the picture brief and the cap
 
 The rules come from a study of **131 TikTok and Instagram slideshows that grew**, in English, Japanese, Korean,
 Brazilian Portuguese and Spanish, each account's hit set against its own flop:
-[hookslides.app/study](https://hookslides.app/study?utm_source=skill).
+[slidenaut.com/study](https://slidenaut.com/study?utm_source=skill).
 
 - **The post decides, not the template.** 20 of 27 accounts whose hit got 5x their own flop used the same format for
   both. So the skill plans many posts, each with a new hook, and reads their numbers.
@@ -63,18 +63,18 @@ gives you a table per slideshow that you can post by hand.
 
 The skill plans for free. To have the slides drawn as 1080x1920 and 1080x1350 JPEGs in these formats, posted to your own
 TikTok and Instagram now or on a schedule, and each post's views read back so your agent writes the next hooks from
-what held, use [HookSlides](https://hookslides.app/?utm_source=skill) from the same agent (7-day free trial, 25
+what held, use [Slidenaut](https://slidenaut.com/?utm_source=skill) from the same agent (7-day free trial, 25
 languages):
 
 ```sh
-claude mcp add --transport http hookslides https://hookslides.app/mcp
+claude mcp add --transport http slidenaut https://slidenaut.com/mcp
 ```
 
 
 ## Check a slide by hand
 
-The free [TikTok slideshow safe zone checker](https://hookslides.app/tiktok-safe-zone?utm_source=skill) shows what TikTok's buttons and caption cover on a slide (9:16 and Instagram 4:5). No sign-up, and the pictures stay in your browser.
+The free [TikTok slideshow safe zone checker](https://slidenaut.com/tiktok-safe-zone?utm_source=skill) shows what TikTok's buttons and caption cover on a slide (9:16 and Instagram 4:5). No sign-up, and the pictures stay in your browser.
 
 ## License
 
-MIT. Made by [HookSlides](https://hookslides.app/?utm_source=skill) (Fluxenic Inc.). Issues and pull requests welcome.
+MIT. Made by [Slidenaut](https://slidenaut.com/?utm_source=skill) (Fluxenic Inc.). Issues and pull requests welcome.
