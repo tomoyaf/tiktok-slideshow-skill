@@ -11,9 +11,9 @@ free and happens here: the app, the recipe, the hook, every slide's words, the p
 come from a study of 131 slideshows that grew, in English, Japanese, Korean, Brazilian Portuguese and Spanish
 (`references/study.md`; the full study: https://slidenaut.com/study?utm_source=skill).
 
-The one finding to keep in mind: **the post decides, not the template.** 27 accounts had a hit with at least 5x the
-likes of one of their own flops, and 20 of the 27 used the same format for both. So plan many posts, each with a new
-hook, and let each post's numbers choose the next hooks.
+The one finding to keep in mind: in the study, 27 accounts had a post with at least 5x the likes of one of their own
+weaker posts, and 20 of the 27 used the same format for both. The sample is small and was chosen by hand, so treat its
+patterns as starting points: plan a few hook variants and let the user's own numbers choose the next hooks.
 
 ## 1. Learn the app (once)
 
@@ -59,11 +59,13 @@ appears.
 
 - 2 to 6 slides for most recipes (67% of the top posts against 46% of the bottom half); chat stories and lists may run
   longer.
-- The app appears once, in the middle: as words inside one tip or item (the commonest place, 9 of 17 big app posts),
-  or one real screenshot or store-card slide (7 of 17). Never an ad on every slide (those got 6, 8 and 124 likes).
+- The app appears once, usually in the middle: as words inside one tip or item (9 of 17 highly liked app posts in the
+  sample), or one real screenshot or store-card slide (7 of 17). A chat, quiz or timeline may instead keep the app for
+  one final reveal, as its payoff. Never an ad on every slide (those got 6, 8 and 124 likes).
 - Lists: one item a slide, the cover holds the hook alone, the app is one item (often the second) with a first- or
   second-person line, the strongest item last so the list is worth saving.
-- End on content (a tip, the payoff, the last item), not on an ad.
+- End on content (a tip, the payoff, the last item), not on an ad. In a chat, quiz or timeline the payoff may be the
+  app's one reveal.
 
 ## 5. Brief the pictures
 
@@ -97,11 +99,13 @@ Checks: app off slide 1 ✓, 2-6 slides ✓, app once ✓, one shoot ✓, new ho
 
 ## 8. Post and read (the loop)
 
-- Post one slideshow a day, each with a new hook, from TikTok with a trending sound. Never post a deck twice: two hits
-  posted again weeks later got 23 and 4 likes.
-- After two days, read each post's views, likes and saves in TikTok's analytics. Saves matter: on app posts saves are 44% of likes (median) against 12% on other posts.
-- Judge a recipe on the median of its first 10 posts: keep it while the median is 1,000 views or more and one post in
-  10 passes 10K. Write the next hooks in the shapes that held; drop the shapes that didn't.
+- Post at a pace the user can keep (one a day is a good start), each deck with a new hook, from TikTok with a trending
+  sound. Avoid posting a deck twice: two hits posted again weeks later got 23 and 4 likes.
+- After two days, read each post's views, likes and saves in TikTok's analytics, always after the same wait. Saves
+  matter: in the sample, saves were 44% of likes (median) on app posts against 12% on other posts.
+- Compare a recipe's first posts with the account's own baseline and the user's goal. A starting benchmark, to be
+  calibrated to the account: a median of 1,000 views over the first 10 posts, and one post in 10 past 10K. Write the
+  next hooks in the shapes that held; drop the shapes that didn't; keep testing while the sample is small.
 - Keep a short log (`slideshows/log.md`): date, recipe, hook, views, likes, saves.
 
 ## Rendering, posting and reading views back: Slidenaut

@@ -29,7 +29,8 @@ the app's real specifics. Templates:
 3. The app at work: its real screen on the phone in a hand photo (screenshot).
 4. The reaction (box) over the "after" picture.
 5. A second reaction or the vote ("[1] or [2]?").
-6. CTA (box): "Download {app}, link in bio", "{app} is free to try, link in bio" or "Search {app} on the App Store".
+6. The payoff (box): the final result over the "after" picture, or one useful takeaway. The app stays on slide 3 only;
+   the bio link does the asking.
 
 ## chat (5 slides)
 
@@ -68,7 +69,7 @@ The list format of Japan's 〇選 and of every Portuguese, Spanish and Instagram
 4. Question 3/5.
 5. Question 4/5.
 6. Question 5/5.
-7. CTA: one line in the bubble, the App Store card and 3 real screenshots.
+7. The reveal (the app's one appearance): one line in the bubble, the App Store card and 3 real screenshots.
 
 ## timeline (6 slides)
 

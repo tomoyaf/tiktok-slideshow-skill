@@ -11,7 +11,7 @@
       "description": "Hook shapes, eight slide-by-slide recipes and the rules from 131 TikTok and Instagram slideshows that grew: plan slideshows that bring users to your app.",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": { "name": "Slidenaut", "url": "https://slidenaut.com/?utm_source=skill" },
       "homepage": "https://slidenaut.com/study?utm_source=skill",
       "repository": "https://github.com/tomoyaf/tiktok-slideshow-skill",
