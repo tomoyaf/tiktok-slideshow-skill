@@ -73,6 +73,8 @@ claude mcp add --transport http slidenaut https://slidenaut.com/mcp
 
 ## Check a slide by hand
 
+The free [TikTok slideshow and Instagram carousel maker](https://slidenaut.com/carousel-maker?utm_source=skill) turns a hook and a few lines into 1080 × 1920 or 1080 × 1350 slides in five looks from slideshows with 100K+ likes, ready to download. No sign-up, no watermark.
+
 The free [TikTok slideshow safe zone checker](https://slidenaut.com/tiktok-safe-zone?utm_source=skill) shows what TikTok's buttons and caption cover on a slide (9:16 and Instagram 4:5). No sign-up, and the pictures stay in your browser.
 
 ## License
