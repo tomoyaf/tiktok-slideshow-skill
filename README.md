@@ -16,6 +16,21 @@ Brazilian Portuguese and Spanish, each account's hit set against its own flop:
 - **2 to 6 slides, real photos, one item a slide in lists, the chat app of the country** (LINE in Japan, WhatsApp in
   dark mode for Portuguese and Spanish).
 
+## Try a script in your browser
+
+[Make a TikTok slideshow or Instagram carousel](https://slidenaut.com/carousel-maker?utm_source=skill#script)
+without signing up. Copy these lines, paste them into the script box, and choose **Replace slides**.
+
+```text
+My desk was tidy. I still couldn't get started.
+I kept opening yesterday's 23 tabs.
+Now I leave one sentence unfinished at the end of the day.
+Tomorrow I know exactly where to start.
+```
+
+Choose a look, add your own photos or use the samples, then select **Make the slideshow**.
+Save a single JPEG or the whole zip for free. The maker accepts up to 10 lines of 160 characters each.
+
 ## Install
 
 Any agent ([skills.sh](https://skills.sh)):
@@ -47,7 +62,7 @@ Codex, Cursor and others: `npx skills add tomoyaf/tiktok-slideshow-skill -a code
 > Turn this tip list into a 5-slide TikTok slideshow with the app in tip 3.
 
 The agent reads your repository or asks a few questions about the app, picks recipes, writes the hooks and slides, and
-gives you a table per slideshow that you can post by hand.
+gives you a slide plan and a block of text ready to paste into the maker.
 
 ## What's inside
 
@@ -72,8 +87,6 @@ claude mcp add --transport http slidenaut https://slidenaut.com/mcp
 
 
 ## Check a slide by hand
-
-The free [TikTok slideshow and Instagram carousel maker](https://slidenaut.com/carousel-maker?utm_source=skill) turns a hook and a few lines into 1080 × 1920 or 1080 × 1350 slides in five looks from slideshows with 100K+ likes, ready to download. No sign-up, no watermark.
 
 The free [TikTok slideshow safe zone checker](https://slidenaut.com/tiktok-safe-zone?utm_source=skill) shows what TikTok's buttons and caption cover on a slide (9:16 and Instagram 4:5). No sign-up, and the pictures stay in your browser.
 
